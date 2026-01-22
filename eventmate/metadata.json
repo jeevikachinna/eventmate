@@ -1,0 +1,8 @@
+
+{
+  "name": "EventMaster Pro",
+  "description": "A comprehensive Online Event Booking and Management System featuring role-based dashboards, interactive seat selection, simulated payments, QR code ticketing, and feedback moderation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
